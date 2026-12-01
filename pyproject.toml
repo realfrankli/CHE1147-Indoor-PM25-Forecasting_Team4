@@ -1,0 +1,48 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "indoor-pm25-forecasting"
+version = "0.1.0"
+description = "Machine learning pipeline for short-horizon indoor PM2.5 forecasting in California homes (CHE1147)"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [
+    { name = "Dante Flores" },
+    { name = "Frank Li" },
+    { name = "Yazan Zamel" },
+]
+license = { text = "MIT" }
+
+dependencies = [
+    "numpy>=1.24,<3",
+    "pandas>=2.0,<3",
+    "matplotlib>=3.7,<4",
+    "scikit-learn>=1.3,<2",
+    "seaborn>=0.12,<1",
+    "lightgbm>=4,<5",
+    "xgboost>=2.0,<3",
+    "jupyterlab>=4,<5",
+    "ipykernel>=6,<7",
+    "optuna>=3,<4",
+    "tqdm>=4.65,<5",
+]
+
+[project.optional-dependencies]
+dev = [
+    "ipython>=8",
+    "nbconvert>=7",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["Main Python Files*"]
+
+[tool.black]
+line-length = 100
+target-version = ["py310"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
