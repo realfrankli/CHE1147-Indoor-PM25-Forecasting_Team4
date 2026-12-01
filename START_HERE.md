@@ -2,7 +2,7 @@
 
 This folder is the **complete local repository content**. It contains all original research files (raw data, notebooks, scripts) plus the organized pipeline, results, and the **research highlight**.
 
-## Quick start for teammates
+## Quick start 
 
 **You do not need to run any code just to read the results.**
 
