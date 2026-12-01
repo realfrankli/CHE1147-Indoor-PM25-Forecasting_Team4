@@ -10,7 +10,33 @@ This folder is the **complete local repository content**. It contains all origin
 2. See [`decisions.md`](decisions.md) for the justification of modeling choices (household split, features, metrics, capping).
 3. Open any committed plots or result CSVs directly.
 
-To reproduce or modify the analysis, open and run [`Main_File.ipynb`](Main_File.ipynb). That notebook is the main entry point; it calls the modular scripts as needed.
+## Setting up the environment (to run or modify the code)
+
+The repository includes two files that define the Python packages used in the project:
+
+- [`pyproject.toml`](pyproject.toml) — modern project file (recommended)
+- [`requirements-paper.in`](requirements-paper.in) — simple requirements list
+
+### Option A: using pyproject.toml (recommended)
+
+```bash
+# Create and activate a virtual environment
+uv venv
+source .venv/bin/activate          # Windows: .venv\Scripts\activate
+
+# Install the project and its dependencies
+uv pip install -e .
+```
+
+### Option B: using the requirements file
+
+```bash
+python -m venv .venv
+source .venv/bin/activate          # Windows: .venv\Scripts\activate
+pip install -r requirements-paper.in
+```
+
+After the environment is active, open and run [`Main_File.ipynb`](Main_File.ipynb). That notebook is the main entry point; it calls the modular scripts under `Main Python Files/` as needed.
 
 ## Recommended: GitHub Desktop (Mac or Windows)
 
@@ -44,7 +70,10 @@ GitHub Desktop → File → New repository → choose this folder → commit →
 .
 ├── RESEARCH_HIGHLIGHT.md      ← start here for results
 ├── decisions.md               ← why we chose these methods
-├── Main Python Files/          ← modular code (data_loader, features, models, evaluation, run_*.py)
+├── pyproject.toml             ← environment definition (recommended)
+├── requirements-paper.in      ← alternative requirements list
+├── Main_File.ipynb            ← main notebook entry point
+├── Main Python Files/         ← modular code (data_loader, features, models, evaluation, run_*.py)
 ├── DATA/                      ← raw and processed household files
 └── ...                        ← original notebooks and supporting files
 ```
