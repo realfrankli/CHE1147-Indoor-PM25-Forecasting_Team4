@@ -43,6 +43,8 @@ The repository contains the original team materials plus a cleaned modular pipel
 | 🗂️ **[`Older versions/`](Older%20versions/)** | Previous project versions and archived notebooks/HTML |
 | 🚀 **[`START_HERE.md`](START_HERE.md)** | Clone / upload instructions for teammates |
 | 📋 **[`PRESERVATION_AUDIT.md`](PRESERVATION_AUDIT.md)** | Audit of preserved original files |
+| 📋 **[`pyproject.toml`](pyproject.toml)** | Environment to be copied for the files to run |
+| 📋 **[`requirements-paper.in`](requirements-paper.in)** | Simple list of packages needed flr the files to run |
 
 ### Python modules (`Main Python Files/`)
 
